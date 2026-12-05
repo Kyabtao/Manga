@@ -2812,3 +2812,56 @@ line, and the **Page 007 brief** — an Office assessor who is courteous and unc
 teacher asking for her two off-roll children to be written down unlawfully, and the register entering the
 school's own crime in its own hand while the bowl starts collecting the wage she is about to lose
 (*Record the two.*). Build run AFTER the README/AUDIT edits, per the R14.4 process rule.
+
+### R15.7 Chapter 015 Page 007 — *the count* — DONE: nine ticks, two gaps, and the school's own crime read aloud
+
+**Interpretation on record.** User instruction this run: "Continue." No page specified; the README NEXT
+position (Ch. 015 P.007, from the R15.6 brief) was built. Committed and reversible.
+
+**Canon grounding before writing:** the audit notice nailed at dawn (P.006); the licensed woman's seal,
+wage and roll (P.004–P.005); the two children the roll does not hold and the slates the Office's coin
+bought (P.006); the register's rule that every entry is read aloud; the grey clerk's discipline of no
+name and no face — honored here by making the assessor a different office and a different person.
+
+**Script.** `story/page-007.md` — 7 panels, `Camera:` on every panel, notes + card sections. Beats: the
+assessor arrives on foot with a board and a satchel, no cart and no guard, and waits out the second hour →
+nine ticked against children's faces and then two more at the end of the bench → the pen hovering over two
+empty ruled lines → the ask (*then write it*) and the warning given once and in full (seal withdrawn at
+term's end, nine unsealed, the wage gone, and the Office not wrong to take it) → the two lines written,
+the satchel never opened → Ira reads the Office's own words from the lowest step, *accurate* rather than
+quiet → the bowl, a brass earring, two hands already waiting. Ladder run: *Record the two.* Chain-stop
+ONE, unspent; mother off-panel; Loom absent; snow-heavy figure absent; sill's knots untouched.
+
+**Cast + world.** `characters/cast-page-007.md` — 7 entries, all card-lined (the Assessor · the Licensed
+Woman · Ira · the Grandmother · Kessa · the Errand-Boy · the Machine, off-panel). `other/glossary.md` +8
+terms (the assessor · "two present, not on the roll" · the seal withdrawn at term's end · "write what is in
+the room" · "the first true thing their paper has said" · the school's own crime · "the bowl will need to
+be bigger" · "record the two"). `other/locations.md` +2 (the board's foot · the lowest step).
+
+**Art — built with the page, read at full resolution, no character drift.** Single generation: 864×1821
+(ratio 2.11, portrait ✓, all 7 tiers present), re-encoded (`-strip`, max PNG compression) from 3.62 MB
+into the band. Final: **`images/page-007.png` — 864×1821, ratio 2.11, 2.71 MB, screen 0 warnings.**
+
+**Agent read (vision available), verdict CORRECT with soft flags:** P1 the assessor in plain grey with the
+ruled board and the closed satchel, the hooded boy behind her, eleven children on the benches with slates
+and the licence above, the unlicensed groups stopped mid-lesson ✓ · P2 the count along the benches, nine
+ticks made and two children at the far end with new pale slates ✓ · P3 the board's column of nine ticks and
+name-marks with the pen above the first empty line, two children's faces soft behind ✓ (the page's coldest
+and best image) · P4 the assessor and the teacher close together with the board held down between them and
+the children's backs in the foreground ✓ · P5 the board's foot with both lines filled and the same short
+word twice, the satchel still shut ✓ · P6 Ira reading the register from the lowest step with the crowd
+turned to her and the assessor stopped at the crowd's edge, listening to her own words ✓ · P7 the bowl with
+petties, the brass earring going in, two hands waiting, and the grey sleeve and closed board leaving at the
+frame's edge ✓. No legible lettering anywhere: the board carries ticks and short marks, the notices carry
+tallies ✓. Agnikhand palette in wet daylight and lamplight ✓. Soft flags for the human queue: (1) P1's
+pinned licence reads as a tally-board rather than a sealed leaf at page scale; (2) P3's name-marks are
+small enough that the "nine matched, two blank" distinction takes a moment to read; (3) 864×1821 is the
+off-house canvas class.
+
+**Gate after the page:** HARD FAILURES none · 158 png · duplicates 0 · 23,206 links / 0 broken ·
+reproducible True · chapters 15 (ch015 in progress 7/10) · cast card-lines 147/100 missing 0 ·
+chain-stop lines 14/14 · mother-in-Camera manual-confirm 3/3. README refreshed: 147 pages, position
+line, and the **Page 008 brief** — the seal withdrawn on the day named and courteously, the unsealed term
+beginning the same afternoon with the first column since the terms that has no Office figure in it, and a
+second licence at dusk addressed to *the school*, with money this time and the same condition in the same
+dry knots (*Licence the school.*). Build run AFTER the README/AUDIT edits, per the R14.4 process rule.

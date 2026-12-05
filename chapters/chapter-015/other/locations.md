@@ -92,3 +92,16 @@ insistence. The stallholder is now the quarter's witness that the money was spen
 The middle of the school's scarred table, where a cracked clay bowl mended with wire sits from Page 006
 with a handful of petties in it — the quarter's wage for the two children off the roll — between an
 unlit lamp and the till's slate. Anyone may look into it. Nobody counts it aloud.
+
+## THE BOARD'S FOOT
+
+The bottom two ruled lines of any Office morning-board, where discrepancies are entered: from Page 007 the
+place where two children were written down as present and taught unlawfully, twice in the same small word.
+In the quarter the phrase comes to mean the whole arrangement — a school that keeps its unlawful children
+and says so on paper.
+
+## THE LOWEST STEP
+
+The bottom step of the stall's frontage, used from Page 007 as the school's reading-place: where the
+register is read aloud to whoever is standing in the wet, with the Office's own clerk sometimes stopped at
+the edge of the crowd, listening to her own words being entered in somebody else's hand.
